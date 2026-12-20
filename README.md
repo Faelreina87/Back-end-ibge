@@ -47,14 +47,6 @@ curl -X POST http://localhost:3000/registros -H "Content-Type: application/json"
 curl http://localhost:3000/registros
 ```
 
-## Problemas comuns
-
-| Erro | Solução |
-|---|---|
-| `bad auth` | Usuário ou senha errados na `MONGODB_URI` |
-| `Server selection timed out` | Libere o IP no *Network Access* do Atlas |
-| `querySrv ECONNREFUSED` | Use a *Standard connection string* do Atlas |
-| App não acessa no Codespaces | Aba *Ports* → porta 3000 → *Public* |
 
 ## Licença
 MIT
